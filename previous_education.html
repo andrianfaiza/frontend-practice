@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            background-color: #f9f9f9;
+        }
+        .form-wrapper {
+            margin-top: 40px;
+        }
+        .table-container {
+            width: 800px;
+            border-collapse: collapse;
+            background-color: white;
+            box-shadow: 0 0 10px rgba( 0, 0, 0, 1);
+        }
+        .header {
+            background-color: #0d2c47;
+            color: white;
+            font-weight: bold;
+            padding: 10px;
+        }
+        td {
+            padding: 8px;
+            vertical-align: top;
+        }
+        .label {
+            font-weight: bold;
+            width: 120px;
+        }
+        input[type="text"] {
+            width: 100%;
+            border: none;
+            border-bottom: 1px solid black;
+            padding: 4px;
+        }
+        .note {
+            font-size: 0.9em;
+            text-decoration: underline;
+            color: #555;
+            margin-left: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-wrapper">
+        <table class="table-container" border="1">
+            <tr>
+                <td colspan="4" class="header">PENDIDIKAN SEBENARNYA</td>
+            </tr>
+            <tr>
+                <td class="label">Nama TK/RA</td>
+                <td>:</td>
+                <td colspan="2"><input type="text" name="nama_tk" value="Nurul Iman"></td>
+
+            </tr>
+            <tr>
+                <td class="label">NPSN</td>
+                <td>:</td>
+                <td><input type="text" name="npsn" value="69904140"></td>
+                <td><span class="note">Tanyakan di TK/RA as</span></td>
+            </tr>
+            <tr>
+                <td class="label">Alamat</td>
+                <td>:</td>
+                <td colspan="2"><input type="text" name="alamat" value="Jln. H.Nafi, No.26, Desa Mhs. Masjid"></td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>

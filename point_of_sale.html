@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Point of Sale</title>
+<link rel="stylesheet" href="CSS/point_of_sale.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    
+<h2>🛒 Point of Sale</h2>
+
+<h3><i class="bi bi-box cube"></i>Produk</h3>
+
+<div class="container">
+
+    <!-- PRODUK -->
+    <div class="products">
+        <input type="text" class="search" placeholder="Cari produk (nama/barcode)...">
+
+        <div class="product-grid" id="productList"></div>
+    </div>
+
+    <!-- KERANJANG -->
+    <div class="cart">
+        <div class="cart-header">
+            <h3>Keranjang (<span id="itemCount">0</span> item)</h3>
+
+            <button class="clear" onclick="clearCart()">Kosongkan</button>
+        </div>
+
+        <div id="cartItems"></div>
+
+        <div class="total">Total: Rp <span id="total">0</span></div>
+        <button class="checkout">Checkout</button>
+    </div>
+
+</div>
+
+<script src="Javascript/point_of_sale.js"></script>
+</body>
+</html>

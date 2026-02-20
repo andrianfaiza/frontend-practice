@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox</title>
+    <style>
+        html {
+            height: 100%;
+            background-color: skyblue;
+        }
+        .flexbox-container {
+            display: flex;
+            background-color: yellow;
+            justify-content: space-evenly;
+        }
+        .flexbox-item {
+            width: 200px;
+            background-color: salmon;
+            border: 1px solid black;
+            margin: 20px ;
+        }
+        .flexbox-1 {
+            min-height: 100px;
+        }
+        .flexbox-2 {
+            min-height: 200px;
+        }
+        .flexbox-3 {
+            min-height: 300px;
+        }
+    </style>
+</head>
+<body>
+    <div class="flexbox-container">
+        <div class="flexbox-item flexbox-1"></div>
+        <div class="flexbox-item flexbox-2"></div>
+        <div class="flexbox-item flexbox-3"></div>
+    </div>
+</body>
+</html>

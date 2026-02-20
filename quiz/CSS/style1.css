@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.nav {
+    width: 100%;
+    background-color: blue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 100px;
+    box-sizing: border-box;
+}
+.logo {
+    color: white;
+    font-weight: bold;
+    font-size: 30px;
+    margin-left: 30px;
+}
+
+.nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav li {
+    list-style: none;
+    display: inline;
+    margin: 40px;
+}
+
+.iklan {
+    height: 220px;
+    background-color: blue;
+    margin: 20px 100px;
+    border-radius: 20px 20px 0px 0px;
+    background-image: url(../cat.jpg);  
+    background-size:cover;
+}
+.menu {
+    margin: 20px 100px;
+}
+
+ .produk {
+    width: 240px;
+    height: 150px;
+    border: 1px solid gray;
+    box-sizing: border-box;
+ }
+.produk img {
+    width: 100%;
+    height: 170px;
+}
+.tombol {
+    display: flex;
+    justify-content: space-around;
+    gap: 3px;
+    
+}
+.tombol button {
+    padding: 5px 10px;
+    cursor: pointer;
+    width: 100%;
+    border: none;
+
+}
+.b2 {
+    background-color: blue;
+    color: white;
+}
+.tombol .b1 {
+    background-color: white;
+    border: 1px solid blue;
+    color: blue;
+}
+.menu {
+    display: flex;
+    justify-content: space-evenly;
+    margin: 20px;
+}
+.produk-unggulan {
+    margin: 20px 100px;
+}

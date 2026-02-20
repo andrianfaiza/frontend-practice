@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <aside>
+            <div class="logo">
+                <div class="profil-user">HB</div>
+                <H1>Toko <span>Online</span></H1>
+            </div>
+            <div class="menu">
+                <ul>
+                    <li><a class="active" href="../dashboard.html">Dashboard</a></li>
+                    <li><a  href="index.html">Produk</a></li>
+                    <li><a href="">Transaksi</a></li>
+                    <li><a href="">Pelanggan</a></li>
+                </ul>
+            </div>
+            <h3>LAINNYA</h3>
+            <div class="menu">
+                <ul>
+                    <li><a href="">Pengaturan</a></li>
+                    <li><a href="">Laporan</a></li>
+                    <li><a href="">Bantuan</a></li>
+                </ul>
+            </div>
+        </aside>
+        <nav>
+            <div class="title">Dashboard</div>
+            <div class="user">
+                <h2>Halo, Habibi</h2>
+                <a href="">Profil</a>
+            </div>
+        </nav>
+
+        <div class="produk">
+            <div class="pHeader">
+                <h2>Semua Produk</h2>
+                <p>menampilkan semua produkmu</p>
+            </div>
+            <div class="pToolbar">
+                <input type="search" placeholder="Cari Produk">
+                <a href="tambah.html">+ Tambah</a>
+            </div>
+
+            <div class="produkItem">
+                <table>
+                    <thead>
+                        <tr>
+                            <td>#</td>
+                            <td>Id Produk</td>
+                            <td>Nama Produk</td>
+                            <td>Kategori Produk</td>
+                            <td>Harga</td>
+                            <td>Stok</td>
+                            <td>Aksi</td>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="no">1</td>
+                            <td>12334</td>
+                            <td>Es Teh Manis</td>
+                            <td>Minuman</td>
+                            <td>Rp 5.000,00</td>
+                            <td>20</td>
+                            <td class="aksi">
+                                <a href="edit.html">edit</a>
+                                <button>hapus</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="no">2</td>
+                            <td>12334</td>
+                            <td>Es Teh Manis</td>
+                            <td>Minuman</td>
+                            <td>Rp 5.000,00</td>
+                            <td>20</td>
+                            <td class="aksi">
+                                <a href="edit.html">edit</a>
+                                <button>hapus</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>

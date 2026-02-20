@@ -1,0 +1,180 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+.container1{
+    display: grid;
+    grid-template-areas: "side nav" "side content";
+    grid-template-columns: 15% 85%;
+    grid-template-rows: 70px auto;
+   height: 100vh;
+}
+
+aside{
+    /* width: 250px; */
+    grid-area: side;
+    background-color: #0075c4;
+    height: 100vh;
+     overflow-y: auto;
+     scrollbar-width: none;
+}
+
+aside .logo .profil-user{
+    width: 30px;
+    height: 30px;
+    background-color:#efa00b;
+    border-radius: 5px;
+    margin-left: 20px;
+    color: white;
+    font-weight: bold;
+    line-height: 30px;
+    text-align: center;
+    
+}
+
+aside .logo {
+    background-color: #0267c1;
+    height: 70px;
+    display: flex;
+    text-align: center;
+    align-items: center;
+}
+
+aside .logo h1{
+    font-size: 25px;
+    margin-left: 5px;
+    color: white;
+}
+aside .logo h1 span{
+    color: #efa00b;
+}
+aside .logo p{
+    font-size: 10px;
+    font-style: italic;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    height: 40px;
+    display: inline-block;
+    line-height: 40px;
+    width: 100%;
+    color: white;
+    padding-left: 30px;
+    box-sizing: border-box;
+}
+.menu ul li a:hover {
+    background-color: #0267c1;
+    color: #efa00b;
+}
+.menu ul li .active {
+    background-color: #0267c1;
+    color: #efa00b;
+}
+
+aside h3 {
+    font-size: 15px;
+    font-weight: normal;
+    margin-top: 30px;
+    margin-left: 20px;
+    color: #efa00b;
+}
+
+
+nav{
+    grid-area: nav;
+    background-color: #efa00b;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 50px;
+    box-sizing: border-box;
+    text-align: center;
+    line-height: 70px;
+    color: white;
+    
+}
+nav .user{
+    display: flex;
+    gap: 30px;
+}
+
+nav .user h2{
+    font-weight: normal;
+    font-size: 18px;
+}
+nav .user a{
+    font-weight: normal;
+    font-size: 18px;
+    text-decoration: none;
+    color: white;
+}
+
+nav .title{
+    font-size: 25px;
+    font-weight: bold;
+}
+.produk h2 {
+    margin: 5px 20px;
+}
+.form-tambah {
+    margin: 0px 20px;
+    /* border: 1px solid #ccc; */
+    background-color: rgb(165, 144, 144);
+    padding: 20px 10px;
+}
+.tambahItem div input {
+    width: 100%;
+}
+.tambahItem {
+    grid-area: content;
+}
+.tambahItem div {
+    margin: 10px 20px;
+    
+}
+.tambahItem input {
+    display: block;
+    border: none;
+    border-radius: 5px;
+    height: 30px;
+}
+.tambahItem {
+    display: grid;
+    grid-template-areas: "id nama" "kategori harga" "stok stok";
+    grid-template-columns: 1fr 1fr ;
+    grid-template-rows: 1fr 1fr;
+}
+.stok {
+    grid-column: 1 / -1;
+    width: 97%;
+}
+.aksi {
+    margin: 10px 5px;
+}
+.aksi a {
+    text-decoration: none;
+    color: white;
+    background-color: rgb(145, 214, 42);
+    padding: 6px 15px;
+    border-radius: 5px;
+    margin-left: 10px;
+    /* margin-bottom: 20px; */
+    display: inline-block;
+}
+.aksi button {
+    /* padding: 8px 15px; */
+    width: 70px;
+    height: 36px;
+    border: none;
+    background-color: blueviolet;
+    border-radius: 5px;
+    color: white;
+    /* float: right; */
+    margin-left: 5px;
+}

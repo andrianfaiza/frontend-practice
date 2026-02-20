@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html {
+            margin: 0;
+            padding: 0;
+            font-size: 20px;
+            text-align: center;
+        }
+        .par {
+            width: 70%;
+            border: 5px solid black;
+            margin: auto;
+            padding: 10px;
+            overflow: auto;
+            display: flex;
+            flex-direction: column;
+            flex-wrap: wrap;
+        }
+        .header {
+            background-color: blue;
+            width: 100%;
+            height:  200px;
+            
+        }
+        .aside {
+            background-color: blueviolet;
+            width: 40%;
+            height: 200px;
+            
+        }
+        .main {
+            background-color: salmon;
+            width: 60%;
+            height: 500px;
+            align-self: flex-end;
+        }
+        .nav {
+            background-color: red;
+            width: 40%;
+            height: 300px;
+            
+        }
+        .footer {
+            background-color: rgb(121, 115, 115);
+            width: 100%;
+            height: 100px;
+            
+        }
+        .content {
+            display: flex;
+            flex-direction: row;
+            width: 100%;
+        }
+        .kiri {
+            display: flex;
+            flex-direction: column;
+            width: 40%;
+            border: 1px solid black;
+            overflow: auto;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="par">
+        <div class="header">HEADER</div>
+        <div class="content">
+            <div class="kiri">
+                <div class="aside">ASIDE</div>
+                <div class="nav">NAV</div>
+            </div>
+            <div class="main">MAIN</div>
+        </div>
+        <div class="footer"></div>
+        </div>
+</body>
+</html>
